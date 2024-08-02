@@ -1,14 +1,13 @@
-
-## Comprehensive Guide for New Users: Uploading a New Label
+# Comprehensive Guide for New Users: Uploading a New Label
 
 Welcome to our step-by-step guide designed to help new users like yourself
 effortlessly add new labels and become familiar with our platform's
 functionality.
  Let's get started.
 
-### Saving a New Label
+## Saving a New Label
 
-#### Step 1: Accessing the Website
+### Step 1: Accessing the Website
 
 Navigate to
 
@@ -18,7 +17,7 @@ Upon loading the page, you should see the following:
 
 - ![image](https://github.com/user-attachments/assets/57b59947-13bf-4f2e-bb58-c730c2745a2e)
 
-#### Step 2: Choosing Upload Method
+### Step 2: Choosing Upload Method
 
 You have two options to proceed:
 
@@ -27,7 +26,7 @@ You have two options to proceed:
 
 To toggle between the camera and file upload options, follow these steps:
 
-##### Using the Camera Feature
+#### Using the Camera Feature
 
 1. Grant camera access to your browser:
 
@@ -39,13 +38,13 @@ To toggle between the camera and file upload options, follow these steps:
 the camera switch button:
 4. When ready, capture your picture by clicking on "Capture."
 
-##### Uploading a File
+#### Uploading a File
 
 1. Click on the large upload area:
     - ![image](https://github.com/user-attachments/assets/e3e9736f-0da4-440f-b19b-cac49bc602cb)
 2. Select the desired file from your computer and confirm by clicking "Open."
 
-#### Step 3: Managing Uploaded Files
+### Step 3: Managing Uploaded Files
 
 Once uploaded, your file will appear in the list where you can:
 
@@ -61,11 +60,11 @@ the "X" button when you hover over it:
   - ![image](https://github.com/user-attachments/assets/93a603ba-2d3d-4f94-a784-bebef5722e25)
   - ![image](https://github.com/user-attachments/assets/8c9fa0eb-3fc9-4bdb-ace9-199f4e055bc7)
 
-#### Step 4: Submitting Your Label(s)
+### Step 4: Submitting Your Label(s)
 
 After uploading all necessary files, click "Submit" at the bottom of the page:
 
-#### Step 5: Approving Label Information
+### Step 5: Approving Label Information
 
 A new page will display, requiring you to verify each information field:
 
@@ -81,7 +80,7 @@ on the progress bar signifies approval:
 
     - ![image](https://github.com/user-attachments/assets/409607e0-f8f2-435c-b67b-c7fd9eaa611a)
 
-#### Step 6: Final Confirmation Before Submission
+### Step 6: Final Confirmation Before Submission
 
 After approving all fields, click on the "Submit" button to proceed:
 
