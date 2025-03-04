@@ -1,18 +1,29 @@
 # HomePage
 
-## Base Explanation of the Page
-Provide a brief overview of what this page does. Explain its primary purpose, the main features it offers, and any user interactions that occur on this page. Include how it fits into the overall application.
+## Explanation of the HomePage
+The HomePage serves as a fundamental hub where users can upload multiple images prior to starting the analysis. Users have the capability to rename or delete images by right-clicking on them. Additionally, from this page, users can navigate to the dashboard by clicking on the user icon located in the top right corner. They can also access the (incomplete) search page via the side menu.
 
 ## Page Relations
 Below is a diagram illustrating this page's relations with other pages.
 
 ```mermaid
 graph LR
-    A[Page Name]
-    B[Page that use the page]
-    C[Page related to the documented page]
-    B --> A
+    A[HomePage]
+    B[Dropzone]
+    C[FileList]
+    D[LoadingButton]
+    E[useUploadedFilesStore]
+    F[useLabelDataStore]
+    G[useRouter]
+    H[useTranslation]
+
+    A --> B
     A --> C
+    A --> D
+    A --> E
+    A --> F
+    A --> G
+    A --> H
 ```
 
 ## Techniques and Tools Used
