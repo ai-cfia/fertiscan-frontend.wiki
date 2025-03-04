@@ -4,7 +4,7 @@
 The HomePage serves as a fundamental hub where users can upload multiple images prior to starting the analysis. Users have the capability to rename or delete images by right-clicking on them. Additionally, from this page, users can navigate to the dashboard by clicking on the user icon located in the top right corner. They can also access the (incomplete) search page via the side menu.
 
 ## Page Relations
-Below is a diagram illustrating this page's relations with other pages.
+Below is a diagram illustrating this page's relations with other pages, components and stores.
 
 ```mermaid
 graph LR
