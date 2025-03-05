@@ -10,11 +10,9 @@ Below is a diagram illustrating this page's relations with other pages.
 graph LR
     A[Dashboard Page]
     B[Inspection Detail Page]
-    C[Login Page]
-    D[Home Page]
+    C[Home Page]
     A --> B
     C --> A
-    A --> D
 ```
 
 ## Techniques and Tools Used
